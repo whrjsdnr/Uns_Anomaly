@@ -1,0 +1,39 @@
+.venv/
+__pycache__/
+*.py[cod]
+/data/
+/dataset/
+/outputs/
+/weights/
+/checkpoints/
+/third_party/
+/configs/*.local.toml
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# 모델 가중치
+/weights/
+
+# 외부 모델 저장소
+/third_party/
+
+# 인증정보 및 로컬 에이전트 설정
+/.aws/
+/.codex/
+/.agents/
+.env
+.env.*
+!.env.example
+
+# Python 캐시
+.pytest_cache/
+.mypy_cache/
+
+# 모델 가중치 파일
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx

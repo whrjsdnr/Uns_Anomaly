@@ -1,0 +1,29 @@
+device = "cpu"
+output_resolution = "original"
+seed = 42
+allow_ng = false
+variants_per_source = 1
+reserved_for_c = ["QS"]
+
+[split_weights]
+A = 0.2
+B = 0.2
+C = 0.6
+
+# Fill one section per approved class. Class quotas are accepted product sets.
+# Target totals across classes: A=2000, B=2000, C=6000.
+# [classes.audiojack.codes]
+# HS = 1
+# QS = 1
+# [classes.audiojack.target_products]
+# A = 0
+# B = 0
+# C = 0
+
+[classes]
+
+[placement]
+policy = "exclude_sample_gt"
+
+[training_history]
+status = "unknown"
